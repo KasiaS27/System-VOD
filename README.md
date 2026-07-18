@@ -82,7 +82,7 @@ Interfejs aplikacji desktopowej jest taki sam jak w wersji webowej. Aplikacja zo
 
 - oglądanie zwiastunów,
 - odtwarzanie materiałów online,
-- prezentacja szczegółów wybranego filmu. :contentReference[oaicite:5]{index=5}
+- prezentacja szczegółów wybranego filmu.
 
 ### Funkcje mobilne
 
@@ -173,8 +173,7 @@ Projekt może zostać rozszerzony o:
 - listę ulubionych,
 - playlisty,
 - wyszukiwarkę z dodatkowymi filtrami,
-- synchronizację danych pomiędzy urządzeniami,
-- bardziej zaawansowany mechanizm szyfrowania pobieranych materiałów. :contentReference[oaicite:10]{index=10}
+- synchronizację danych pomiędzy urządzeniami
 
 
 ## ℹ️ Informacje
